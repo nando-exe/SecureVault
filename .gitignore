@@ -1,0 +1,61 @@
+# ===== NetBeans =====
+# Configuración local de cada usuario (rutas, JDK local, historial, etc.)
+/nbproject/private/
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# ===== Salida de compilación (Ant / NetBeans) =====
+/build/
+/dist/
+/store/
+*.class
+
+# ===== Archivos generados por Java =====
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+*.log
+
+# ===== Otros IDEs (por si alguien usa uno distinto) =====
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+bin/
+
+# ===== Sistema operativo =====
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+# Linux
+*~
+.directory
+
+# ===== Temporales / respaldos =====
+*.tmp
+*.bak
+*.swp
+*.orig
+*.rej
+
+# ===== Datos locales sensibles (SecureVault) =====
+.env
+*.local.properties
