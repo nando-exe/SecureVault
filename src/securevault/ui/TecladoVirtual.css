@@ -1,0 +1,63 @@
+/* Estilos del teclado virtual (TecladoVirtualView.fxml) */
+
+.raiz {
+    -fx-background-color: #F0F8FF;
+}
+
+.titulo {
+    -fx-font-weight: bold;
+    -fx-text-fill: #2b3a55;
+}
+
+.aviso {
+    -fx-font-size: 11px;
+    -fx-font-style: italic;
+    -fx-text-fill: #888888;
+}
+
+/* Círculos indicadores */
+.indicador {
+    -fx-fill: transparent;
+    -fx-stroke: #2b3a55;
+    -fx-stroke-width: 2;
+}
+
+.indicador-lleno {
+    -fx-fill: #2b3a55;
+}
+
+/* Botones */
+.digito, .secundario, .aceptar, .cancelar {
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.digito {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-background-color: #2b3a55;
+    -fx-text-fill: white;
+}
+
+.digito:armed {
+    -fx-background-color: #1a2436;
+}
+
+.secundario {
+    -fx-font-size: 13px;
+    -fx-background-color: #d9dee7;
+    -fx-text-fill: #2b3a55;
+}
+
+.aceptar {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-color: #2e7d32;
+    -fx-text-fill: white;
+}
+
+.cancelar {
+    -fx-font-size: 14px;
+    -fx-background-color: #c62828;
+    -fx-text-fill: white;
+}

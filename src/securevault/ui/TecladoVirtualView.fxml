@@ -1,11 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns:fx="http://javafx.com/fxml/1">
-    
-</AnchorPane>
+<VBox fx:id="raiz" alignment="CENTER" prefWidth="300.0" spacing="10.0" styleClass="raiz" stylesheets="@TecladoVirtual.css" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="securevault.ui.TecladoVirtualController">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+   <children>
+      <Label fx:id="lblTitulo" styleClass="titulo" text="Verificación MFA">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblMensaje" text="Ingresa tu código de 6 dígitos" wrapText="true" />
+
+      <!-- Indicadores: solo se rellenan, nunca se muestra el dígito -->
+      <HBox alignment="CENTER" spacing="10.0">
+         <padding>
+            <Insets bottom="8.0" top="8.0" />
+         </padding>
+         <children>
+            <Circle fx:id="ind0" radius="8.0" styleClass="indicador" />
+            <Circle fx:id="ind1" radius="8.0" styleClass="indicador" />
+            <Circle fx:id="ind2" radius="8.0" styleClass="indicador" />
+            <Circle fx:id="ind3" radius="8.0" styleClass="indicador" />
+            <Circle fx:id="ind4" radius="8.0" styleClass="indicador" />
+            <Circle fx:id="ind5" radius="8.0" styleClass="indicador" />
+         </children>
+      </HBox>
+
+      <!-- Los textos 0-9 son solo para verlos en Scene Builder:
+           el controlador los reacomoda al azar al abrir y en cada clic -->
+      <GridPane alignment="CENTER" hgap="8.0" vgap="8.0">
+         <children>
+            <Button fx:id="btn1" focusTraversable="false" mnemonicParsing="false" onAction="#pulsarDigito" prefHeight="54.0" prefWidth="72.0" styleClass="digito" text="1" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+            <Button fx:id="btn2" focusTraversable="false" mnemonicParsing="false" onAction="#pulsarDigito" prefHeight="54.0" prefWidth="72.0" styleClass="digito" text="2" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+            <Button fx:id="btn3" focusTraversable="false" mnemonicParsing="false" onAction="#pulsarDigito" prefHeight="54.0" prefWidth="72.0" styleClass="digito" text="3" GridPane.columnIndex="2" GridPane.rowIndex="0" />
+            <Button fx:id="btn4" focusTraversable="false" mnemonicParsing="false" onAction="#pulsarDigito" prefHeight="54.0" prefWidth="72.0" styleClass="digito" text="4" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+            <Button fx:id="btn5" focusTraversable="false" mnemonicParsing="false" onAction="#pulsarDigito" prefHeight="54.0" prefWidth="72.0" styleClass="digito" text="5" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Button fx:id="btn6" focusTraversable="false" mnemonicParsing="false" onAction="#pulsarDigito" prefHeight="54.0" prefWidth="72.0" styleClass="digito" text="6" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+            <Button fx:id="btn7" focusTraversable="false" mnemonicParsing="false" onAction="#pulsarDigito" prefHeight="54.0" prefWidth="72.0" styleClass="digito" text="7" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+            <Button fx:id="btn8" focusTraversable="false" mnemonicParsing="false" onAction="#pulsarDigito" prefHeight="54.0" prefWidth="72.0" styleClass="digito" text="8" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <Button fx:id="btn9" focusTraversable="false" mnemonicParsing="false" onAction="#pulsarDigito" prefHeight="54.0" prefWidth="72.0" styleClass="digito" text="9" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+            <Button focusTraversable="false" mnemonicParsing="false" onAction="#borrar" prefHeight="54.0" prefWidth="72.0" styleClass="secundario" text="Borrar" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+            <Button fx:id="btn0" focusTraversable="false" mnemonicParsing="false" onAction="#pulsarDigito" prefHeight="54.0" prefWidth="72.0" styleClass="digito" text="0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            <Button focusTraversable="false" mnemonicParsing="false" onAction="#limpiar" prefHeight="54.0" prefWidth="72.0" styleClass="secundario" text="Limpiar" GridPane.columnIndex="2" GridPane.rowIndex="3" />
+         </children>
+      </GridPane>
+
+      <HBox alignment="CENTER" spacing="12.0">
+         <children>
+            <Button focusTraversable="false" mnemonicParsing="false" onAction="#cancelar" prefHeight="40.0" prefWidth="110.0" styleClass="cancelar" text="Cancelar" />
+            <Button fx:id="btnAceptar" disable="true" focusTraversable="false" mnemonicParsing="false" onAction="#aceptar" prefHeight="40.0" prefWidth="110.0" styleClass="aceptar" text="Aceptar" />
+         </children>
+      </HBox>
+      <Label styleClass="aviso" text="El teclado físico está deshabilitado. Usa el mouse." />
+   </children>
+</VBox>
