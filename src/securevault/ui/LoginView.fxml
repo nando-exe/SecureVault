@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="321.0" style="-fx-background-color: #F0F8FF;" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/26">
+   <children>
+      <Label layoutX="108.0" layoutY="32.0" text="Inicio de sesion">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="72.0" layoutY="57.0" text="Ingresa tu usuario y tu contraseña" />
+      <Label layoutX="24.0" layoutY="126.0" text="Usuario" />
+      <Label layoutX="24.0" layoutY="200.0" text="Contraseña" />
+      <TextField fx:id="tfUsuario" layoutX="24.0" layoutY="143.0" prefHeight="37.0" prefWidth="276.0" promptText="EJ: jperez" />
+      <TextField fx:id="tfContrasenia" layoutX="24.0" layoutY="217.0" prefHeight="37.0" prefWidth="276.0" promptText="********" />
+      <Button layoutX="22.0" layoutY="276.0" mnemonicParsing="false" onAction="#handleIngresar" prefHeight="46.0" prefWidth="276.0" text="Entrar" />
+   </children>
+</AnchorPane>
